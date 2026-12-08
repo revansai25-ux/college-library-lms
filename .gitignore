@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Production build output (generated on Render during deploy)
+frontend/dist/
+
+# Secrets & local environment variables (NEVER commit local DB passwords!)
+.env
+backend/.env
+frontend/.env
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
